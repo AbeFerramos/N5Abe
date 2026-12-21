@@ -15,108 +15,108 @@ const BOMBAS = {
 
 const DEFAULT_ESPACIOS = [
   // P3 ALA CURTA
-  { id: "3Q0309", planta: "P3 - Ala Curta", fila: "top", code: "3Q0309-3Q0318", nombre: "Mòduls Tècnics Sup.", tipo: "tech", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0305", planta: "P3 - Ala Curta", fila: "top", code: "3Q0305", nombre: "Pas de Distribució", tipo: "tech", bomba: 3, verificado: false, notas: "" },
-  { id: "3Q0303", planta: "P3 - Ala Curta", fila: "bottom", code: "3Q0303", nombre: "Laboratori 1", tipo: "lab", bomba: 1, verificado: false, notas: "" },
-  { id: "3Q0304", planta: "P3 - Ala Curta", fila: "bottom", code: "3Q0304", nombre: "Laboratori 2", tipo: "lab", bomba: 1, verificado: false, notas: "" },
-  { id: "3Q0321", planta: "P3 - Ala Curta", fila: "bottom", code: "3Q0321-3Q0322", nombre: "Espai Tècnic", tipo: "tech", bomba: 3, verificado: false, notas: "" },
+  { id: "3Q0309", planta: "P3 - Ala Curta", fila: "top", orden: 1, code: "3Q0309-3Q0318", nombre: "Mòduls Tècnics Sup.", tipo: "tech", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0305", planta: "P3 - Ala Curta", fila: "top", orden: 2, code: "3Q0305", nombre: "Pas de Distribució", tipo: "tech", bomba: 3, verificado: false, notas: "" },
+  { id: "3Q0303", planta: "P3 - Ala Curta", fila: "bottom", orden: 1, code: "3Q0303", nombre: "Laboratori 1", tipo: "lab", bomba: 1, verificado: false, notas: "" },
+  { id: "3Q0304", planta: "P3 - Ala Curta", fila: "bottom", orden: 2, code: "3Q0304", nombre: "Laboratori 2", tipo: "lab", bomba: 1, verificado: false, notas: "" },
+  { id: "3Q0321", planta: "P3 - Ala Curta", fila: "bottom", orden: 3, code: "3Q0321-3Q0322", nombre: "Espai Tècnic", tipo: "tech", bomba: 3, verificado: false, notas: "" },
 
   // P2 ALA CURTA
-  { id: "3Q0203", planta: "P2 - Ala Curta", fila: "top", code: "3Q0203 / 3Q0202", nombre: "Office i Magatzem 1", tipo: "office", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0231", planta: "P2 - Ala Curta", fila: "top", code: "3Q0231", nombre: "Despatx 11", tipo: "office", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0233", planta: "P2 - Ala Curta", fila: "top", code: "3Q0233", nombre: "Despatx 12", tipo: "office", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0234", planta: "P2 - Ala Curta", fila: "top", code: "3Q0234", nombre: "Despatx 13", tipo: "office", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0236", planta: "P2 - Ala Curta", fila: "top", code: "3Q0236", nombre: "Despatx 14", tipo: "office", bomba: 7, verificado: false, notas: "" },
-  { id: "3Q0237", planta: "P2 - Ala Curta", fila: "top", code: "3Q0237", nombre: "Despatx 15", tipo: "office", bomba: 7, verificado: false, notas: "" },
-  { id: "3Q0239", planta: "P2 - Ala Curta", fila: "top", code: "3Q0239", nombre: "Despatx 16", tipo: "office", bomba: 7, verificado: false, notas: "" },
-  { id: "3Q0232", planta: "P2 - Ala Curta", fila: "bottom", code: "3Q0232", nombre: "Laboratori 4", tipo: "lab", bomba: 1, verificado: false, notas: "" },
-  { id: "3Q0235", planta: "P2 - Ala Curta", fila: "bottom", code: "3Q0235", nombre: "Laboratori 5", tipo: "lab", bomba: 1, verificado: false, notas: "" },
-  { id: "3Q0238", planta: "P2 - Ala Curta", fila: "bottom", code: "3Q0238", nombre: "Laboratori 6", tipo: "lab", bomba: 1, verificado: false, notas: "" },
-  { id: "3Q0242", planta: "P2 - Ala Curta", fila: "bottom", code: "3Q0242", nombre: "Espai Tècnic", tipo: "tech", bomba: 3, verificado: false, notas: "" },
+  { id: "3Q0203", planta: "P2 - Ala Curta", fila: "top", orden: 1, code: "3Q0203 / 3Q0202", nombre: "Office i Magatzem 1", tipo: "office", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0231", planta: "P2 - Ala Curta", fila: "top", orden: 2, code: "3Q0231", nombre: "Despatx 11", tipo: "office", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0233", planta: "P2 - Ala Curta", fila: "top", orden: 3, code: "3Q0233", nombre: "Despatx 12", tipo: "office", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0234", planta: "P2 - Ala Curta", fila: "top", orden: 4, code: "3Q0234", nombre: "Despatx 13", tipo: "office", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0236", planta: "P2 - Ala Curta", fila: "top", orden: 5, code: "3Q0236", nombre: "Despatx 14", tipo: "office", bomba: 7, verificado: false, notas: "" },
+  { id: "3Q0237", planta: "P2 - Ala Curta", fila: "top", orden: 6, code: "3Q0237", nombre: "Despatx 15", tipo: "office", bomba: 7, verificado: false, notas: "" },
+  { id: "3Q0239", planta: "P2 - Ala Curta", fila: "top", orden: 7, code: "3Q0239", nombre: "Despatx 16", tipo: "office", bomba: 7, verificado: false, notas: "" },
+  { id: "3Q0232", planta: "P2 - Ala Curta", fila: "bottom", orden: 1, code: "3Q0232", nombre: "Laboratori 4", tipo: "lab", bomba: 1, verificado: false, notas: "" },
+  { id: "3Q0235", planta: "P2 - Ala Curta", fila: "bottom", orden: 2, code: "3Q0235", nombre: "Laboratori 5", tipo: "lab", bomba: 1, verificado: false, notas: "" },
+  { id: "3Q0238", planta: "P2 - Ala Curta", fila: "bottom", orden: 3, code: "3Q0238", nombre: "Laboratori 6", tipo: "lab", bomba: 1, verificado: false, notas: "" },
+  { id: "3Q0242", planta: "P2 - Ala Curta", fila: "bottom", orden: 4, code: "3Q0242", nombre: "Espai Tècnic", tipo: "tech", bomba: 3, verificado: false, notas: "" },
 
   // P2 ALA LARGA
-  { id: "3Q0209", planta: "P2 - Ala Larga", fila: "top", code: "3Q0209", nombre: "Despatx 202", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0210", planta: "P2 - Ala Larga", fila: "top", code: "3Q0210", nombre: "Despatx 204", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0212", planta: "P2 - Ala Larga", fila: "top", code: "3Q0212", nombre: "Despatx 206", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0213", planta: "P2 - Ala Larga", fila: "top", code: "3Q0213", nombre: "Despatx 208", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0216", planta: "P2 - Ala Larga", fila: "top", code: "3Q0216", nombre: "Despatx 210", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0217", planta: "P2 - Ala Larga", fila: "top", code: "3Q0217", nombre: "Magatzem 212", tipo: "tech", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0220", planta: "P2 - Ala Larga", fila: "top", code: "3Q0220", nombre: "Despatx 214", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0221", planta: "P2 - Ala Larga", fila: "top", code: "3Q0221", nombre: "Despatx 216", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0223", planta: "P2 - Ala Larga", fila: "top", code: "3Q0223", nombre: "Despatx 218", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0224", planta: "P2 - Ala Larga", fila: "top", code: "3Q0224", nombre: "Despatx 220", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0207", planta: "P2 - Ala Larga", fila: "bottom", code: "3Q0207", nombre: "Laboratori 201a", tipo: "lab", bomba: 6, verificado: false, notas: "" },
-  { id: "3Q0208", planta: "P2 - Ala Larga", fila: "bottom", code: "3Q0208", nombre: "Laboratori 201b", tipo: "lab", bomba: 6, verificado: false, notas: "" },
-  { id: "3Q0211", planta: "P2 - Ala Larga", fila: "bottom", code: "3Q0211", nombre: "Laboratori 203", tipo: "lab", bomba: 6, verificado: false, notas: "" },
-  { id: "3Q0214", planta: "P2 - Ala Larga", fila: "bottom", code: "3Q0214", nombre: "Laboratori 205a", tipo: "lab", bomba: 6, verificado: false, notas: "" },
-  { id: "3Q0215", planta: "P2 - Ala Larga", fila: "bottom", code: "3Q0215", nombre: "Laboratori 205b", tipo: "lab", bomba: 6, verificado: false, notas: "" },
-  { id: "3Q0219", planta: "P2 - Ala Larga", fila: "bottom", code: "3Q0219", nombre: "Laboratori 207", tipo: "lab", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0222", planta: "P2 - Ala Larga", fila: "bottom", code: "3Q0222", nombre: "Laboratori 209", tipo: "lab", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0209", planta: "P2 - Ala Larga", fila: "top", orden: 1, code: "3Q0209", nombre: "Despatx 202", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0210", planta: "P2 - Ala Larga", fila: "top", orden: 2, code: "3Q0210", nombre: "Despatx 204", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0212", planta: "P2 - Ala Larga", fila: "top", orden: 3, code: "3Q0212", nombre: "Despatx 206", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0213", planta: "P2 - Ala Larga", fila: "top", orden: 4, code: "3Q0213", nombre: "Despatx 208", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0216", planta: "P2 - Ala Larga", fila: "top", orden: 5, code: "3Q0216", nombre: "Despatx 210", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0217", planta: "P2 - Ala Larga", fila: "top", orden: 6, code: "3Q0217", nombre: "Magatzem 212", tipo: "tech", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0220", planta: "P2 - Ala Larga", fila: "top", orden: 7, code: "3Q0220", nombre: "Despatx 214", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0221", planta: "P2 - Ala Larga", fila: "top", orden: 8, code: "3Q0221", nombre: "Despatx 216", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0223", planta: "P2 - Ala Larga", fila: "top", orden: 9, code: "3Q0223", nombre: "Despatx 218", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0224", planta: "P2 - Ala Larga", fila: "top", orden: 10, code: "3Q0224", nombre: "Despatx 220", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0207", planta: "P2 - Ala Larga", fila: "bottom", orden: 1, code: "3Q0207", nombre: "Laboratori 201a", tipo: "lab", bomba: 6, verificado: false, notas: "" },
+  { id: "3Q0208", planta: "P2 - Ala Larga", fila: "bottom", orden: 2, code: "3Q0208", nombre: "Laboratori 201b", tipo: "lab", bomba: 6, verificado: false, notas: "" },
+  { id: "3Q0211", planta: "P2 - Ala Larga", fila: "bottom", orden: 3, code: "3Q0211", nombre: "Laboratori 203", tipo: "lab", bomba: 6, verificado: false, notas: "" },
+  { id: "3Q0214", planta: "P2 - Ala Larga", fila: "bottom", orden: 4, code: "3Q0214", nombre: "Laboratori 205a", tipo: "lab", bomba: 6, verificado: false, notas: "" },
+  { id: "3Q0215", planta: "P2 - Ala Larga", fila: "bottom", orden: 5, code: "3Q0215", nombre: "Laboratori 205b", tipo: "lab", bomba: 6, verificado: false, notas: "" },
+  { id: "3Q0219", planta: "P2 - Ala Larga", fila: "bottom", orden: 6, code: "3Q0219", nombre: "Laboratori 207", tipo: "lab", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0222", planta: "P2 - Ala Larga", fila: "bottom", orden: 7, code: "3Q0222", nombre: "Laboratori 209", tipo: "lab", bomba: 4, verificado: false, notas: "" },
 
   // P1 ALA CURTA
-  { id: "3Q0134", planta: "P1 - Ala Curta", fila: "top", code: "3Q0134", nombre: "Despatx 9", tipo: "office", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0136", planta: "P1 - Ala Curta", fila: "top", code: "3Q0136", nombre: "Despatx 10", tipo: "office", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0137", planta: "P1 - Ala Curta", fila: "top", code: "3Q0137", nombre: "Despatx 11", tipo: "office", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0139", planta: "P1 - Ala Curta", fila: "top", code: "3Q0139", nombre: "Despatx 12", tipo: "office", bomba: 7, verificado: false, notas: "" },
-  { id: "3Q0140", planta: "P1 - Ala Curta", fila: "top", code: "3Q0140", nombre: "Despatx 13", tipo: "office", bomba: 7, verificado: false, notas: "" },
-  { id: "3Q0142", planta: "P1 - Ala Curta", fila: "top", code: "3Q0142", nombre: "Despatx 14", tipo: "office", bomba: 7, verificado: false, notas: "" },
-  { id: "3Q0135", planta: "P1 - Ala Curta", fila: "bottom", code: "3Q0135", nombre: "Laboratori 4", tipo: "lab", bomba: 1, verificado: false, notas: "" },
-  { id: "3Q0138", planta: "P1 - Ala Curta", fila: "bottom", code: "3Q0138", nombre: "Laboratori 5", tipo: "lab", bomba: 1, verificado: false, notas: "" },
-  { id: "3Q0141", planta: "P1 - Ala Curta", fila: "bottom", code: "3Q0141", nombre: "Laboratori 6A", tipo: "lab", bomba: 1, verificado: false, notas: "" },
-  { id: "3Q0173", planta: "P1 - Ala Curta", fila: "bottom", code: "3Q0173", nombre: "Laboratori 6B", tipo: "lab", bomba: 1, verificado: false, notas: "" },
-  { id: "3Q0145", planta: "P1 - Ala Curta", fila: "bottom", code: "3Q0145 / 3Q0176", nombre: "Espai Tècnic", tipo: "tech", bomba: 3, verificado: false, notas: "" },
+  { id: "3Q0134", planta: "P1 - Ala Curta", fila: "top", orden: 1, code: "3Q0134", nombre: "Despatx 9", tipo: "office", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0136", planta: "P1 - Ala Curta", fila: "top", orden: 2, code: "3Q0136", nombre: "Despatx 10", tipo: "office", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0137", planta: "P1 - Ala Curta", fila: "top", orden: 3, code: "3Q0137", nombre: "Despatx 11", tipo: "office", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0139", planta: "P1 - Ala Curta", fila: "top", orden: 4, code: "3Q0139", nombre: "Despatx 12", tipo: "office", bomba: 7, verificado: false, notas: "" },
+  { id: "3Q0140", planta: "P1 - Ala Curta", fila: "top", orden: 5, code: "3Q0140", nombre: "Despatx 13", tipo: "office", bomba: 7, verificado: false, notas: "" },
+  { id: "3Q0142", planta: "P1 - Ala Curta", fila: "top", orden: 6, code: "3Q0142", nombre: "Despatx 14", tipo: "office", bomba: 7, verificado: false, notas: "" },
+  { id: "3Q0135", planta: "P1 - Ala Curta", fila: "bottom", orden: 1, code: "3Q0135", nombre: "Laboratori 4", tipo: "lab", bomba: 1, verificado: false, notas: "" },
+  { id: "3Q0138", planta: "P1 - Ala Curta", fila: "bottom", orden: 2, code: "3Q0138", nombre: "Laboratori 5", tipo: "lab", bomba: 1, verificado: false, notas: "" },
+  { id: "3Q0141", planta: "P1 - Ala Curta", fila: "bottom", orden: 3, code: "3Q0141", nombre: "Laboratori 6A", tipo: "lab", bomba: 1, verificado: false, notas: "" },
+  { id: "3Q0173", planta: "P1 - Ala Curta", fila: "bottom", orden: 4, code: "3Q0173", nombre: "Laboratori 6B", tipo: "lab", bomba: 1, verificado: false, notas: "" },
+  { id: "3Q0145", planta: "P1 - Ala Curta", fila: "bottom", orden: 5, code: "3Q0145 / 3Q0176", nombre: "Espai Tècnic", tipo: "tech", bomba: 3, verificado: false, notas: "" },
 
   // P1 ALA LARGA
-  { id: "3Q0110", planta: "P1 - Ala Larga", fila: "top", code: "3Q0110", nombre: "Sala Reunions 102", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0112", planta: "P1 - Ala Larga", fila: "top", code: "3Q0112", nombre: "Despatx 106", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0113", planta: "P1 - Ala Larga", fila: "top", code: "3Q0113", nombre: "Despatx 108", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0115", planta: "P1 - Ala Larga", fila: "top", code: "3Q0115", nombre: "Despatx 110", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0116", planta: "P1 - Ala Larga", fila: "top", code: "3Q0116", nombre: "Magatzem 112", tipo: "tech", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0122", planta: "P1 - Ala Larga", fila: "top", code: "3Q0122", nombre: "Sala Reunions 114", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0123", planta: "P1 - Ala Larga", fila: "top", code: "3Q0123", nombre: "Despatx 116", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0125", planta: "P1 - Ala Larga", fila: "top", code: "3Q0125", nombre: "Despatx 118", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0126", planta: "P1 - Ala Larga", fila: "top", code: "3Q0126", nombre: "Office 120", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0108", planta: "P1 - Ala Larga", fila: "bottom", code: "3Q0108", nombre: "Despatx Direcció", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0109", planta: "P1 - Ala Larga", fila: "bottom", code: "3Q0109", nombre: "Despatx Administració", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0111", planta: "P1 - Ala Larga", fila: "bottom", code: "3Q0111", nombre: "Sala Projectes 103", tipo: "lab", bomba: 6, verificado: false, notas: "" },
-  { id: "3Q0114", planta: "P1 - Ala Larga", fila: "bottom", code: "3Q0114", nombre: "Laboratori 105a", tipo: "lab", bomba: 6, verificado: false, notas: "" },
-  { id: "3Q0172", planta: "P1 - Ala Larga", fila: "bottom", code: "3Q0172", nombre: "Laboratori 105b", tipo: "lab", bomba: 6, verificado: false, notas: "" },
-  { id: "3Q0119", planta: "P1 - Ala Larga", fila: "bottom", code: "3Q0119", nombre: "Laboratori 105c", tipo: "lab", bomba: 6, verificado: false, notas: "" },
-  { id: "3Q0121", planta: "P1 - Ala Larga", fila: "bottom", code: "3Q0121", nombre: "Laboratori 105d", tipo: "lab", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0118", planta: "P1 - Ala Larga", fila: "bottom", code: "3Q0118", nombre: "Arxiu", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0124", planta: "P1 - Ala Larga", fila: "bottom", code: "3Q0124", nombre: "Laboratori 109", tipo: "lab", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0110", planta: "P1 - Ala Larga", fila: "top", orden: 1, code: "3Q0110", nombre: "Sala Reunions 102", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0112", planta: "P1 - Ala Larga", fila: "top", orden: 2, code: "3Q0112", nombre: "Despatx 106", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0113", planta: "P1 - Ala Larga", fila: "top", orden: 3, code: "3Q0113", nombre: "Despatx 108", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0115", planta: "P1 - Ala Larga", fila: "top", orden: 4, code: "3Q0115", nombre: "Despatx 110", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0116", planta: "P1 - Ala Larga", fila: "top", orden: 5, code: "3Q0116", nombre: "Magatzem 112", tipo: "tech", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0122", planta: "P1 - Ala Larga", fila: "top", orden: 6, code: "3Q0122", nombre: "Sala Reunions 114", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0123", planta: "P1 - Ala Larga", fila: "top", orden: 7, code: "3Q0123", nombre: "Despatx 116", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0125", planta: "P1 - Ala Larga", fila: "top", orden: 8, code: "3Q0125", nombre: "Despatx 118", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0126", planta: "P1 - Ala Larga", fila: "top", orden: 9, code: "3Q0126", nombre: "Office 120", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0108", planta: "P1 - Ala Larga", fila: "bottom", orden: 1, code: "3Q0108", nombre: "Despatx Direcció", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0109", planta: "P1 - Ala Larga", fila: "bottom", orden: 2, code: "3Q0109", nombre: "Despatx Administració", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0111", planta: "P1 - Ala Larga", fila: "bottom", orden: 3, code: "3Q0111", nombre: "Sala Projectes 103", tipo: "lab", bomba: 6, verificado: false, notas: "" },
+  { id: "3Q0114", planta: "P1 - Ala Larga", fila: "bottom", orden: 4, code: "3Q0114", nombre: "Laboratori 105a", tipo: "lab", bomba: 6, verificado: false, notas: "" },
+  { id: "3Q0172", planta: "P1 - Ala Larga", fila: "bottom", orden: 5, code: "3Q0172", nombre: "Laboratori 105b", tipo: "lab", bomba: 6, verificado: false, notas: "" },
+  { id: "3Q0119", planta: "P1 - Ala Larga", fila: "bottom", orden: 6, code: "3Q0119", nombre: "Laboratori 105c", tipo: "lab", bomba: 6, verificado: false, notas: "" },
+  { id: "3Q0121", planta: "P1 - Ala Larga", fila: "bottom", orden: 7, code: "3Q0121", nombre: "Laboratori 105d", tipo: "lab", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0118", planta: "P1 - Ala Larga", fila: "bottom", orden: 8, code: "3Q0118", nombre: "Arxiu", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0124", planta: "P1 - Ala Larga", fila: "bottom", orden: 9, code: "3Q0124", nombre: "Laboratori 109", tipo: "lab", bomba: 4, verificado: false, notas: "" },
 
   // PB ALA CURTA
-  { id: "3Q0044", planta: "PB - Ala Curta", fila: "top", code: "3Q0044", nombre: "Sala de Compactes", tipo: "office", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0045", planta: "PB - Ala Curta", fila: "top", code: "3Q0045", nombre: "Arxiu", tipo: "office", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0047", planta: "PB - Ala Curta", fila: "top", code: "3Q0047", nombre: "Sala de Reunions", tipo: "office", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0048", planta: "PB - Ala Curta", fila: "top", code: "3Q0048", nombre: "Sala de Reunions 4", tipo: "office", bomba: 7, verificado: false, notas: "" },
-  { id: "3Q0049", planta: "PB - Ala Curta", fila: "top", code: "3Q0049", nombre: "Despatx 23", tipo: "office", bomba: 7, verificado: false, notas: "" },
-  { id: "3Q0051", planta: "PB - Ala Curta", fila: "top", code: "3Q0051", nombre: "Despatx 25 CEVI", tipo: "office", bomba: 7, verificado: false, notas: "" },
-  { id: "3Q0046", planta: "PB - Ala Curta", fila: "bottom", code: "3Q0046", nombre: "Despatx 20", tipo: "office", bomba: 2, verificado: false, notas: "" },
-  { id: "3Q0050", planta: "PB - Ala Curta", fila: "bottom", code: "3Q0050", nombre: "Despatx 24", tipo: "office", bomba: 7, verificado: false, notas: "" },
-  { id: "3Q0054", planta: "PB - Ala Curta", fila: "bottom", code: "3Q0054", nombre: "Espai Tècnic", tipo: "tech", bomba: 3, verificado: false, notas: "" },
+  { id: "3Q0044", planta: "PB - Ala Curta", fila: "top", orden: 1, code: "3Q0044", nombre: "Sala de Compactes", tipo: "office", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0045", planta: "PB - Ala Curta", fila: "top", orden: 2, code: "3Q0045", nombre: "Arxiu", tipo: "office", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0047", planta: "PB - Ala Curta", fila: "top", orden: 3, code: "3Q0047", nombre: "Sala de Reunions", tipo: "office", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0048", planta: "PB - Ala Curta", fila: "top", orden: 4, code: "3Q0048", nombre: "Sala de Reunions 4", tipo: "office", bomba: 7, verificado: false, notas: "" },
+  { id: "3Q0049", planta: "PB - Ala Curta", fila: "top", orden: 5, code: "3Q0049", nombre: "Despatx 23", tipo: "office", bomba: 7, verificado: false, notas: "" },
+  { id: "3Q0051", planta: "PB - Ala Curta", fila: "top", orden: 6, code: "3Q0051", nombre: "Despatx 25 CEVI", tipo: "office", bomba: 7, verificado: false, notas: "" },
+  { id: "3Q0046", planta: "PB - Ala Curta", fila: "bottom", orden: 1, code: "3Q0046", nombre: "Despatx 20", tipo: "office", bomba: 2, verificado: false, notas: "" },
+  { id: "3Q0050", planta: "PB - Ala Curta", fila: "bottom", orden: 2, code: "3Q0050", nombre: "Despatx 24", tipo: "office", bomba: 7, verificado: false, notas: "" },
+  { id: "3Q0054", planta: "PB - Ala Curta", fila: "bottom", orden: 3, code: "3Q0054", nombre: "Espai Tècnic", tipo: "tech", bomba: 3, verificado: false, notas: "" },
 
   // PB ALA LARGA
-  { id: "3Q0019", planta: "PB - Ala Larga", fila: "top", code: "3Q0019", nombre: "Registre", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0020", planta: "PB - Ala Larga", fila: "top", code: "3Q0020", nombre: "Sala de Reunions 3", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0023", planta: "PB - Ala Larga", fila: "top", code: "3Q0023", nombre: "Despatx 14", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0024", planta: "PB - Ala Larga", fila: "top", code: "3Q0024", nombre: "Sala de Reunions 2", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0027", planta: "PB - Ala Larga", fila: "top", code: "3Q0027", nombre: "Despatx 17", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0028", planta: "PB - Ala Larga", fila: "top", code: "3Q0028", nombre: "Magatzem 1", tipo: "tech", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0031", planta: "PB - Ala Larga", fila: "top", code: "3Q0031", nombre: "Sala de Reunions 1", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0034", planta: "PB - Ala Larga", fila: "top", code: "3Q0034", nombre: "Office", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0017", planta: "PB - Ala Larga", fila: "bottom", code: "3Q0017", nombre: "Despatx 10", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0018", planta: "PB - Ala Larga", fila: "bottom", code: "3Q0018", nombre: "Despatx 11", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0021", planta: "PB - Ala Larga", fila: "bottom", code: "3Q0021", nombre: "Despatx 12", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0022", planta: "PB - Ala Larga", fila: "bottom", code: "3Q0022", nombre: "Despatx 13", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0025", planta: "PB - Ala Larga", fila: "bottom", code: "3Q0025", nombre: "Despatx 15", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0026", planta: "PB - Ala Larga", fila: "bottom", code: "3Q0026", nombre: "Despatx 16", tipo: "office", bomba: 5, verificado: false, notas: "" },
-  { id: "3Q0029", planta: "PB - Ala Larga", fila: "bottom", code: "3Q0029", nombre: "Despatx 18", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0030", planta: "PB - Ala Larga", fila: "bottom", code: "3Q0030", nombre: "Arxiu 1", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0032", planta: "PB - Ala Larga", fila: "bottom", code: "3Q0032", nombre: "Arxiu 2", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0033", planta: "PB - Ala Larga", fila: "bottom", code: "3Q0033", nombre: "Arxiu 3", tipo: "office", bomba: 4, verificado: false, notas: "" },
-  { id: "3Q0037", planta: "PB - Ala Larga", fila: "bottom", code: "3Q0037", nombre: "Espai Tècnic", tipo: "tech", bomba: 3, verificado: false, notas: "" }
+  { id: "3Q0019", planta: "PB - Ala Larga", fila: "top", orden: 1, code: "3Q0019", nombre: "Registre", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0020", planta: "PB - Ala Larga", fila: "top", orden: 2, code: "3Q0020", nombre: "Sala de Reunions 3", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0023", planta: "PB - Ala Larga", fila: "top", orden: 3, code: "3Q0023", nombre: "Despatx 14", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0024", planta: "PB - Ala Larga", fila: "top", orden: 4, code: "3Q0024", nombre: "Sala de Reunions 2", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0027", planta: "PB - Ala Larga", fila: "top", orden: 5, code: "3Q0027", nombre: "Despatx 17", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0028", planta: "PB - Ala Larga", fila: "top", orden: 6, code: "3Q0028", nombre: "Magatzem 1", tipo: "tech", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0031", planta: "PB - Ala Larga", fila: "top", orden: 7, code: "3Q0031", nombre: "Sala de Reunions 1", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0034", planta: "PB - Ala Larga", fila: "top", orden: 8, code: "3Q0034", nombre: "Office", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0017", planta: "PB - Ala Larga", fila: "bottom", orden: 1, code: "3Q0017", nombre: "Despatx 10", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0018", planta: "PB - Ala Larga", fila: "bottom", orden: 2, code: "3Q0018", nombre: "Despatx 11", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0021", planta: "PB - Ala Larga", fila: "bottom", orden: 3, code: "3Q0021", nombre: "Despatx 12", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0022", planta: "PB - Ala Larga", fila: "bottom", orden: 4, code: "3Q0022", nombre: "Despatx 13", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0025", planta: "PB - Ala Larga", fila: "bottom", orden: 5, code: "3Q0025", nombre: "Despatx 15", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0026", planta: "PB - Ala Larga", fila: "bottom", orden: 6, code: "3Q0026", nombre: "Despatx 16", tipo: "office", bomba: 5, verificado: false, notas: "" },
+  { id: "3Q0029", planta: "PB - Ala Larga", fila: "bottom", orden: 7, code: "3Q0029", nombre: "Despatx 18", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0030", planta: "PB - Ala Larga", fila: "bottom", orden: 8, code: "3Q0030", nombre: "Arxiu 1", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0032", planta: "PB - Ala Larga", fila: "bottom", orden: 9, code: "3Q0032", nombre: "Arxiu 2", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0033", planta: "PB - Ala Larga", fila: "bottom", orden: 10, code: "3Q0033", nombre: "Arxiu 3", tipo: "office", bomba: 4, verificado: false, notas: "" },
+  { id: "3Q0037", planta: "PB - Ala Larga", fila: "bottom", orden: 11, code: "3Q0037", nombre: "Espai Tècnic", tipo: "tech", bomba: 3, verificado: false, notas: "" }
 ];
 
 function mergeEspacios(stored) {
@@ -127,6 +127,7 @@ function mergeEspacios(stored) {
     const base = byId.get(item.id);
     if (["planta", "fila", "code", "nombre", "tipo"].every(k => item[k] === undefined || typeof item[k] === "string")) {
       Object.assign(base, item, {
+        orden: Number.isInteger(item.orden) ? item.orden : base.orden,
         bomba: Number.isInteger(item.bomba) && item.bomba >= 0 && item.bomba <= 9 ? item.bomba : base.bomba,
         verificado: Boolean(item.verificado),
         notas: typeof item.notas === "string" ? item.notas : "",
@@ -250,11 +251,6 @@ function matchesFilter(espacio) {
   return espacio.bomba === Number(f);
 }
 
-function codeSortKey(espacio) {
-  const m = espacio.code.match(/\d+/);
-  return m ? parseInt(m[0], 10) : 0;
-}
-
 function renderPlan(planta) {
   planTitle.textContent = "N5Abe · " + planta;
   topRow.innerHTML = "";
@@ -262,7 +258,7 @@ function renderPlan(planta) {
 
   espacios
     .filter(e => e.planta === planta)
-    .sort((a, b) => codeSortKey(a) - codeSortKey(b))
+    .sort((a, b) => (a.orden ?? Infinity) - (b.orden ?? Infinity))
     .forEach(espacio => {
     const div = document.createElement("div");
     const visible = matchesFilter(espacio);

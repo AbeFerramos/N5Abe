@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edificio N5 · Mapa Interactivo de Montantes y Bombas</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="N5 Montantes" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>Edificio N5 · Montantes y Bombas</h1>
+  <div class="controls">
+    <select id="floorSelect"></select>
+    <select id="pumpFilter">
+      <option value="all">Todas las bombas</option>
+      <option value="unverified">Solo pendientes de verificar</option>
+      <option value="1">Filtrar: Bomba 1</option>
+      <option value="2">Filtrar: Bomba 2</option>
+      <option value="3">Filtrar: Bomba 3</option>
+      <option value="4">Filtrar: Bomba 4</option>
+      <option value="5">Filtrar: Bomba 5</option>
+      <option value="6">Filtrar: Bomba 6</option>
+      <option value="7">Filtrar: Bomba 7</option>
+      <option value="8">Filtrar: Bomba 8</option>
+      <option value="9">Filtrar: Bomba 9</option>
+    </select>
+    <div class="search-wrap">
+      <input type="text" id="searchInput" placeholder="Buscar despacho, laboratorio o código (3Q0211)..." autocomplete="off" />
+    <div class="search-results" id="searchResults"></div>
+    </div>
+    <button id="installBtn" class="primary" style="display:none;" title="Instalar la app en este dispositivo">⬇ Instalar app</button>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <div class="plan-header">
+      <strong id="planTitle">Planta</strong>
+      <div class="legend-pills">
+        <span class="pill"><span class="dot" style="background:var(--lab)"></span>Laboratorio</span>
+        <span class="pill"><span class="dot" style="background:var(--office)"></span>Despacho / Sala</span>
+        <span class="pill"><span class="dot" style="background:var(--tech)"></span>Espai Tècnic</span>
+      </div>
+    </div>
+
+    <div class="plan-container">
+      <div id="topRow" class="row-rooms"></div>
+      <div class="corridor">PAS DE DISTRIBUCIÓ / PATINILLOS DE INSTALACIONES</div>
+      <div id="bottomRow" class="row-rooms"></div>
+    </div>
+  </section>
+
+  <aside class="card">
+    <strong>Ficha de Espacio y Edición</strong>
+    <div id="detailPanel" style="margin-top:12px; color:var(--muted); font-size:0.9rem;">
+      Clica sobre cualquier despacho o laboratorio del plano para ver o editar su bomba de montante.
+    </div>
+
+    <div style="margin-top:auto; padding-top:18px;">
+      <strong style="font-size:0.82rem;">Bombas en Cubierta (Izq ← Der) · Clica para filtrar</strong>
+      <div class="pumps-bar" id="pumpsBar"></div>
+      <div style="font-size:0.72rem; color:var(--muted); margin-top:4px; text-align:right;">
+        9 (Radiadors) ← ... ← 1 (Lab. Sud-Est)
+      </div>
+
+      <div class="backup-bar">
+        <button id="exportBtn" title="Descargar copia de seguridad con tus cambios">Exportar JSON</button>
+        <button id="importBtn" title="Cargar archivo JSON guardado">Importar JSON</button>
+        <input type="file" id="importFile" accept=".json" style="display:none" />
+      </div>
+    </div>
+  </aside>
+</main>
+
+<div id="toast" class="toast">Cambios guardados</div>
+
+<script src="app.js"></script>
+</body>
+</html>

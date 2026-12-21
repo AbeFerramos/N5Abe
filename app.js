@@ -251,7 +251,7 @@ function matchesFilter(espacio) {
 }
 
 function renderPlan(planta) {
-  planTitle.textContent = "Edificio N5 · " + planta;
+  planTitle.textContent = "N5Abe · " + planta;
   topRow.innerHTML = "";
   bottomRow.innerHTML = "";
 

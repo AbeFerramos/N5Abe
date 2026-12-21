@@ -250,12 +250,20 @@ function matchesFilter(espacio) {
   return espacio.bomba === Number(f);
 }
 
+function codeSortKey(espacio) {
+  const m = espacio.code.match(/\d+/);
+  return m ? parseInt(m[0], 10) : 0;
+}
+
 function renderPlan(planta) {
   planTitle.textContent = "N5Abe · " + planta;
   topRow.innerHTML = "";
   bottomRow.innerHTML = "";
 
-  espacios.filter(e => e.planta === planta).forEach(espacio => {
+  espacios
+    .filter(e => e.planta === planta)
+    .sort((a, b) => codeSortKey(a) - codeSortKey(b))
+    .forEach(espacio => {
     const div = document.createElement("div");
     const visible = matchesFilter(espacio);
     div.className = `room ${espacio.tipo} ${espacio.id === selectedId ? "active" : ""} ${visible ? "" : "dimmed"}`;
